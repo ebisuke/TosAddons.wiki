@@ -5,7 +5,7 @@ debug.TestIncreaseMemory(size)
 * size
 おそらく確保するメモリ量(bytes)
 ## DisableRenderMyPC
-debug.DiableRenderMyPC()  
+debug.DisableRenderMyPC()  
 自キャラを非表示にする。クライアントサイドのみと思われる。  
 これを使用すると、NPCにインタラクトできない。  
 ## TestPCModelPerformance
