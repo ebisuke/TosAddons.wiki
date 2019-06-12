@@ -1,7 +1,8 @@
 ## DrawFan
 debug.DrawFan(x, y, z, vecx, vecz, angle, length)  
 扇型のメッシュを描く。
-継続時間約0.71秒
+継続時間約0.71秒  
+
 * x,y,z  
 原点座標  
 * vecx,vecz  
@@ -9,6 +10,7 @@ debug.DrawFan(x, y, z, vecx, vecz, angle, length)
 cos(θ),sin(θ)でも入れればいい  
 * angle  
 扇の角度(deg)  
+__何故か1/2倍しないといけない__
 * length  
 扇の長さ
 ## DrawPos
