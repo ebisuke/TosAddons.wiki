@@ -1,5 +1,9 @@
 チートに使われる懸念のあるものは公開しません。 
-
+## TestIncreaseMemory
+debug.TestIncreaseMemory(size)  
+メモリを無駄に確保する？  
+* size
+おそらく確保するメモリ量(bytes)
 ## DisableRenderMyPC
 debug.DiableRenderMyPC()  
 自キャラを非表示にする。クライアントサイドのみと思われる。  
