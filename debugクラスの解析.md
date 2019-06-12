@@ -1,7 +1,7 @@
 ## DrawFan
 debug.DrawFan(x, y, z, vecx, vecz, angle, length)  
 扇型のメッシュを描く。
-継続時間0.71秒
+継続時間約0.71秒
 * x,y,z  
 原点座標  
 * vecx,vecy  
@@ -11,3 +11,24 @@ cos(θ),sin(θ)でも入れればいい
 扇の角度(deg)  
 * length  
 扇の長さ
+## DrawPos
+debug.DrawPos(x, y, z, radius)  
+円のメッシュを描く。
+継続時間1フレーム  
+* x,y,z  
+原点座標 
+* radius  
+半径
+
+## DrawSquare  
+debug.DrawSquare(x, y, z, xx, yy, zz, width, duration)  
+点Aから点Bを結ぶ、指定した幅の長方形状の線を描く。  
+継続時間は任意
+* x,y,z  
+点A座標  
+* xx,yy,zz  
+点B座標  
+* width  
+線(長方形)の幅  
+* duration  
+継続時間(秒)
