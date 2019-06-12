@@ -24,7 +24,7 @@ debug.DrawPos(x, y, z, radius)
 
 ## DrawSquare  
 debug.DrawSquare(x, y, z, xx, yy, zz, width, duration)  
-点Aから点Bを結ぶ、指定した幅の長方形状の線を描く。  
+点Aから点Bを結ぶ、指定した幅の長方形状の線メッシュを描く。  
 継続時間は任意
 * x,y,z  
 点A座標  
