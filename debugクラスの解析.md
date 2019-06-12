@@ -4,7 +4,7 @@ debug.DrawFan(x, y, z, vecx, vecz, angle, length)
 継続時間約0.71秒
 * x,y,z  
 原点座標  
-* vecx,vecy  
+* vecx,vecz  
 方向ベクトル  
 cos(θ),sin(θ)でも入れればいい  
 * angle  
