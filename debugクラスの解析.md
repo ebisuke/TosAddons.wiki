@@ -1,8 +1,35 @@
-チートに使われる懸念のあるものは公開しません。  
+チートに使われる懸念のあるものは公開しません。 
+
+## DisableRenderMyPC
+debug.DiableRenderMyPC()  
+自キャラを非表示にする。クライアントサイドのみと思われる。  
+これを使用すると、NPCにインタラクトできない。  
+## TestPCModelPerformance
+debug.TestPCModelPerformance()
+自キャラと同じActorをいくらか生成する。クライアントサイドのみかは不明。
+
+## DumpRes
+debug.DumpRes()
+その時点で読み込まれているリソースをダンプし、開く。
+
+## RepeatZoneEnter
+debug.RepeatZoneEnter()
+バラック⇔ゲームの遷移を繰り返す（危険）
+
+## traceback
+ret= debug.traceback()
+スタックトレースを取得
+* ret
+スタックトレース
+## ReloadAddOnScp
+debug.ReloadAddOnScp()  
+アドオンスクリプトを読み込みなおす
+
 ## ShellExecute
 debug.ShellExecute(path)  
 指定したファイルを実行する。
-
+* path  
+ファイルパスおよび引数
 ## DrawFan
 debug.DrawFan(x, y, z, vecx, vecz, angle, length)  
 扇型のメッシュを描く。
