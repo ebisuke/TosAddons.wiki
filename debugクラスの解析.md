@@ -10,7 +10,7 @@ debug.DrawFan(x, y, z, vecx, vecz, angle, length)
 cos(θ),sin(θ)でも入れればいい  
 * angle  
 扇の角度(deg)  
-__何故か1/2倍しないといけない__
+__何故か2倍しないといけない__
 * length  
 扇の長さ
 ## DrawPos
