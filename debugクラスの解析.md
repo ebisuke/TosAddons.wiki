@@ -1,3 +1,8 @@
+チートに使われる懸念のあるものは公開しません。  
+## ShellExecute
+debug.ShellExecute(path)  
+指定したファイルを実行する。
+
 ## DrawFan
 debug.DrawFan(x, y, z, vecx, vecz, angle, length)  
 扇型のメッシュを描く。
