@@ -5,19 +5,19 @@ debug.DiableRenderMyPC()
 自キャラを非表示にする。クライアントサイドのみと思われる。  
 これを使用すると、NPCにインタラクトできない。  
 ## TestPCModelPerformance
-debug.TestPCModelPerformance()
+debug.TestPCModelPerformance()  
 自キャラと同じActorをいくらか生成する。クライアントサイドのみかは不明。
 
 ## DumpRes
-debug.DumpRes()
+debug.DumpRes()  
 その時点で読み込まれているリソースをダンプし、開く。
 
 ## RepeatZoneEnter
-debug.RepeatZoneEnter()
+debug.RepeatZoneEnter()  
 バラック⇔ゲームの遷移を繰り返す（危険）
 
 ## traceback
-ret= debug.traceback()
+ret= debug.traceback()  
 スタックトレースを取得
 * ret
 スタックトレース
