@@ -23,7 +23,8 @@ debug.RepeatZoneEnter()
 ## traceback
 ret= debug.traceback()  
 スタックトレースを取得
-* ret
+lua標準ライブラリ
+* ret  
 スタックトレース
 ## ReloadAddOnScp
 debug.ReloadAddOnScp()  
